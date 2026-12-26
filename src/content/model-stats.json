@@ -1,0 +1,560 @@
+{
+ "triangles": 878968,
+ "meshes": 177,
+ "materials": 24,
+ "size": [
+  269.8,
+  265.9,
+  105.6
+ ],
+ "parts": {
+  "Bezel": {
+   "tris": 32112,
+   "materials": [
+    "elastomer",
+    "graphite",
+    "gunmetal",
+    "ink",
+    "steel",
+    "void"
+   ],
+   "size": [
+    181.3,
+    181.3,
+    10.7
+   ]
+  },
+  "Coil": {
+   "tris": 33142,
+   "materials": [
+    "copper",
+    "gold",
+    "kapton",
+    "nickel"
+   ],
+   "size": [
+    126,
+    139.4,
+    16.7
+   ]
+  },
+  "Diaphragm": {
+   "tris": 73008,
+   "materials": [
+    "brass",
+    "graphite",
+    "steel",
+    "titanium",
+    "titaniumback"
+   ],
+   "size": [
+    160.4,
+    160.4,
+    15.4
+   ]
+  },
+  "Emitters": {
+   "tris": 95808,
+   "materials": [
+    "brass",
+    "gold",
+    "gunmetal",
+    "pcb",
+    "steel",
+    "titanium",
+    "void"
+   ],
+   "size": [
+    100.1,
+    100.1,
+    43.7
+   ]
+  },
+  "Flex": {
+   "tris": 22316,
+   "materials": [
+    "chip",
+    "copper",
+    "gold",
+    "kapton",
+    "steel"
+   ],
+   "size": [
+    101.8,
+    120.9,
+    15.4
+   ]
+  },
+  "Housing": {
+   "tris": 41824,
+   "materials": [
+    "brass",
+    "copper",
+    "graphite",
+    "steel",
+    "void"
+   ],
+   "size": [
+    184.9,
+    184.9,
+    38
+   ]
+  },
+  "Logic": {
+   "tris": 34008,
+   "materials": [
+    "bisque",
+    "ceramiccap",
+    "chip",
+    "foil",
+    "gold",
+    "gunmetal",
+    "ink",
+    "nickel",
+    "pcb",
+    "steel"
+   ],
+   "size": [
+    158.7,
+    158.7,
+    6.4
+   ]
+  },
+  "Magnets": {
+   "tris": 17616,
+   "materials": [
+    "ink",
+    "nickel",
+    "steel",
+    "vermilion"
+   ],
+   "size": [
+    157.2,
+    157.2,
+    12.7
+   ]
+  },
+  "RearPlate": {
+   "tris": 39760,
+   "materials": [
+    "felt",
+    "graphite",
+    "gunmetal",
+    "ink",
+    "steel",
+    "void"
+   ],
+   "size": [
+    181.6,
+    181.6,
+    9.7
+   ]
+  },
+  "ScrewsFront": {
+   "tris": 35568,
+   "materials": [
+    "steel"
+   ],
+   "size": [
+    168.1,
+    168.1,
+    11
+   ]
+  },
+  "ScrewsRear": {
+   "tris": 35568,
+   "materials": [
+    "steel"
+   ],
+   "size": [
+    168.1,
+    168.1,
+    11
+   ]
+  },
+  "Spider": {
+   "tris": 37520,
+   "materials": [
+    "bisque",
+    "spider"
+   ],
+   "size": [
+    162,
+    162,
+    2.9
+   ]
+  },
+  "Spreader": {
+   "tris": 14596,
+   "materials": [
+    "copper",
+    "nickel",
+    "steel"
+   ],
+   "size": [
+    158,
+    158,
+    7.8
+   ]
+  },
+  "Surround": {
+   "tris": 22048,
+   "materials": [
+    "elastomer",
+    "gunmetal",
+    "steel"
+   ],
+   "size": [
+    168.4,
+    168.4,
+    6.3
+   ]
+  },
+  "Axle_L": {
+   "tris": 21676,
+   "materials": [
+    "brass",
+    "graphite",
+    "gunmetal",
+    "nickel",
+    "steel",
+    "void"
+   ],
+   "size": [
+    22.8,
+    22.8,
+    62
+   ]
+  },
+  "Axle_R": {
+   "tris": 21676,
+   "materials": [
+    "brass",
+    "graphite",
+    "gunmetal",
+    "nickel",
+    "steel",
+    "void"
+   ],
+   "size": [
+    22.8,
+    22.8,
+    62
+   ]
+  },
+  "Baffle_L": {
+   "tris": 39988,
+   "materials": [
+    "brass",
+    "graphite"
+   ],
+   "size": [
+    81.5,
+    177.6,
+    51.1
+   ]
+  },
+  "Baffle_R": {
+   "tris": 34228,
+   "materials": [
+    "brass",
+    "graphite"
+   ],
+   "size": [
+    44.1,
+    161.2,
+    51.1
+   ]
+  },
+  "Guide_L": {
+   "tris": 19576,
+   "materials": [
+    "amber",
+    "bisque",
+    "chip",
+    "copper",
+    "ink",
+    "kapton",
+    "led"
+   ],
+   "size": [
+    83.7,
+    176.9,
+    37.6
+   ]
+  },
+  "Guide_R": {
+   "tris": 19576,
+   "materials": [
+    "amber",
+    "bisque",
+    "chip",
+    "copper",
+    "ink",
+    "kapton",
+    "led"
+   ],
+   "size": [
+    47,
+    156.6,
+    37.6
+   ]
+  },
+  "Hinge_L": {
+   "tris": 7644,
+   "materials": [
+    "brass",
+    "graphite",
+    "gunmetal",
+    "steel"
+   ],
+   "size": [
+    40.1,
+    42.1,
+    59
+   ]
+  },
+  "Hinge_R": {
+   "tris": 7644,
+   "materials": [
+    "brass",
+    "graphite",
+    "gunmetal",
+    "steel"
+   ],
+   "size": [
+    40.7,
+    42.3,
+    60.1
+   ]
+  },
+  "Porcelain_L": {
+   "tris": 26610,
+   "materials": [
+    "bisque",
+    "porcelain",
+    "void"
+   ],
+   "size": [
+    130,
+    208.8,
+    68.9
+   ]
+  },
+  "Porcelain_R": {
+   "tris": 26588,
+   "materials": [
+    "bisque",
+    "porcelain",
+    "void"
+   ],
+   "size": [
+    89.9,
+    196.2,
+    68.9
+   ]
+  },
+  "Spine_L": {
+   "tris": 14896,
+   "materials": [
+    "graphite",
+    "gunmetal",
+    "steel"
+   ],
+   "size": [
+    99.5,
+    189.3,
+    48.7
+   ]
+  },
+  "Spine_R": {
+   "tris": 14896,
+   "materials": [
+    "graphite",
+    "gunmetal",
+    "steel"
+   ],
+   "size": [
+    63.2,
+    170.7,
+    48.7
+   ]
+  },
+  "Ballast": {
+   "tris": 6532,
+   "materials": [
+    "brass",
+    "graphite",
+    "steel",
+    "void"
+   ],
+   "size": [
+    200,
+    5,
+    68
+   ]
+  },
+  "Board": {
+   "tris": 15624,
+   "materials": [
+    "bisque",
+    "ceramiccap",
+    "chip",
+    "foil",
+    "gold",
+    "gunmetal",
+    "ink",
+    "nickel",
+    "pcb",
+    "steel",
+    "void"
+   ],
+   "size": [
+    100,
+    7.3,
+    79.8
+   ]
+  },
+  "Cells": {
+   "tris": 2424,
+   "materials": [
+    "chip",
+    "elastomer",
+    "foil",
+    "kapton",
+    "nickel",
+    "pcb",
+    "vermilion"
+   ],
+   "size": [
+    178,
+    5.2,
+    70.9
+   ]
+  },
+  "Deck": {
+   "tris": 18240,
+   "materials": [
+    "amber",
+    "chip",
+    "gold",
+    "graphite",
+    "gunmetal",
+    "ink",
+    "steel",
+    "void"
+   ],
+   "size": [
+    238.5,
+    14.6,
+    105.6
+   ]
+  },
+  "Dial": {
+   "tris": 8092,
+   "materials": [
+    "brass",
+    "gunmetal",
+    "titanium",
+    "vermilion"
+   ],
+   "size": [
+    33.5,
+    8.4,
+    33.5
+   ]
+  },
+  "DialCore": {
+   "tris": 12644,
+   "materials": [
+    "brass",
+    "chip",
+    "gold",
+    "nickel",
+    "pcb",
+    "steel"
+   ],
+   "size": [
+    26.8,
+    19.6,
+    26.8
+   ]
+  },
+  "Drive_L": {
+   "tris": 3796,
+   "materials": [
+    "brass",
+    "chip",
+    "elastomer",
+    "graphite",
+    "nickel",
+    "steel",
+    "vermilion"
+   ],
+   "size": [
+    20.4,
+    27.8,
+    36.4
+   ]
+  },
+  "Drive_R": {
+   "tris": 3796,
+   "materials": [
+    "brass",
+    "chip",
+    "elastomer",
+    "graphite",
+    "nickel",
+    "steel",
+    "vermilion"
+   ],
+   "size": [
+    20.4,
+    27.8,
+    36.4
+   ]
+  },
+  "Foot": {
+   "tris": 4812,
+   "materials": [
+    "elastomer",
+    "steel",
+    "void"
+   ],
+   "size": [
+    227,
+    3.8,
+    95
+   ]
+  },
+  "Keel": {
+   "tris": 3120,
+   "materials": [
+    "gunmetal",
+    "void"
+   ],
+   "size": [
+    237,
+    6.8,
+    103
+   ]
+  },
+  "Yoke": {
+   "tris": 9996,
+   "materials": [
+    "brass",
+    "elastomer",
+    "graphite",
+    "gunmetal",
+    "steel",
+    "void"
+   ],
+   "size": [
+    166,
+    39.9,
+    53
+   ]
+  }
+ },
+ "lite": 388417
+}

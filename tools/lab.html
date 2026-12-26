@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf-8><style>html,body{margin:0;background:#000}canvas{width:100vw;height:100vh;display:block}</style><canvas></canvas>
+<script type="module">
+import { Engine } from '/src/engine/engine.js'
+const e = window.e = new Engine(document.querySelector('canvas'), { quality: new URLSearchParams(location.search).get('q') || 'high', assets: { model: '/models/vesper.glb', lite: '/models/vesper-lite.glb', ring: '/textures/board-ring.webp', main: '/textures/board-main.webp' } })
+e.fixed = true
+const t0=performance.now(); await e.load(p => console.log('load', p.toFixed(2), Math.round(performance.now()-t0))); console.log('programs', e.renderer.info.programs.length)
+e.intro = 1
+window.shot = (p, clock = 2) => { e.clock = clock; e.jump(p); for (let i = 0; i < 3; i++) e.sync(0); e.sync(.016); e.progress = p; e.sync(0); e.render() }
+{ const gl=e.renderer.getContext(); console.log('programs', e.renderer.info.programs.map(p=>p.name+':'+p.type).join(' ')) }
+shot(0)
+window.ok = true
+</script>

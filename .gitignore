@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vercel/
+.claude/
+.env*
+archive/
+debug.log
+*.log
+__pycache__/
+# Rebuilt by `npm run model` and `npm run build`
+model/build/
+VESPER-02.html
